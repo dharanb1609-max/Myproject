@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Ordering System - Payment</title>
+</head>
+<body>
+
+    <header>
+        <p align="center"><b>FOOD ORDERING SYSTEM</b></p>
+        <h1 align="center">PAYMENT GATEWAY</h1>
+        <hr width="70%">
+    </header>
+
+    <h2>Payment Details</h2>
+
+    <form action="/success" method="POST">
+        
+        <!-- Customer Information -->
+        <fieldset>
+            <h3>Customer Information</h3>
+            <p>
+                <label for="fullname">Full Name</label><br>
+                <!-- Pre-fills name if passed from Flask backend -->
+                <input type="text" id="fullname" name="FullName" value="{{ name if name else '' }}" placeholder="Enter your full name" required>
+            </p>
+            <p>
+                <label for="phone">Phone Number</label><br>
+                <input type="tel" id="phone" name="Phone" placeholder="Enter mobile number" required>
+            </p>
+            <p>
+                <label for="address">Delivery Address</label><br>
+                <textarea id="address" name="Address" rows="3" cols="30" placeholder="Enter full address" required></textarea>
+            </p>
+        </fieldset>
+
+        <br>
+
+        <!-- Payment Method Selection -->
+        <fieldset>
+            <h3>Payment Method</h3>
+
+            <!-- UPI Option -->
+            <p>
+                <input type="radio" id="upi" name="PaymentMethod" value="UPI" required>
+                <label for="upi"><b>UPI / GPay / PhonePe / Paytm</b></label>
+            </p>
+            <p>
+                <label for="upi_id">UPI ID:</label>
+                <input type="text" id="upi_id" name="UpiId" placeholder="example@upi">
+            </p>
+
+            <hr>
+
+            <!-- Card Option -->
+            <p>
+                <input type="radio" id="card" name="PaymentMethod" value="Card">
+                <label for="card"><b>Credit / Debit Card</b></label>
+            </p>
+            <p>
+                <label for="card_num">Card Number:</label>
+                <input type="text" id="card_num" name="CardNumber" placeholder="1234 5678 9012 3456">
+            </p>
+            <p>
+                <label for="expiry">Expiry Date:</label>
+                <input type="text" id="expiry" name="Expiry" placeholder="MM/YY">
+            </p>
+
+            <!-- FIXED: Added closing bracket to <hr> tag below -->
+            <hr>
+
+            <!-- Net Banking Option -->
+            <p>
+                <input type="radio" id="netbanking" name="PaymentMethod" value="NetBanking">
+                <label for="netbanking"><b>Net Banking</b></label>
+            </p>
+            <p>
+                <label for="bank">Select Bank:</label>
+                <select id="bank" name="BankName">
+                    <option value="">Select Bank</option>
+                    <option value="SBI">State Bank of India (SBI)</option>
+                    <option value="HDFC">HDFC Bank</option>
+                    <option value="ICICI">ICICI Bank</option>
+                    <option value="Axis">Axis Bank</option>
+                </select>
+            </p>
+
+            <hr>
+
+            <!-- COD Option -->
+            <p>
+                <input type="radio" id="cod" name="PaymentMethod" value="COD">
+                <label for="cod"><b>Cash on Delivery (COD)</b></label>
+            </p>
+        </fieldset>
+
+        <br>
+
+        <p>
+            <button type="submit">Order Now</button>
+            <button type="reset">Reset Form</button>
+        </p>
+
+    </form>
+
+    <footer>
+        <hr>
+        <p align="center">&copy; 2026 NGP Food Ordering System. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

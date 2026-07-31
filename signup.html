@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+</head>
+<body style="background-color: rgb(151, 208, 223);">
+    <center>
+        <br><br>
+        <fieldset style="width: 320px;text-align:left;padding: 50px;background-color: ghostwhite;">
+            <h1>Creating an account</h1>
+
+            <!-- Form submits POST request to /signup -->
+            <form action="/signup" method="POST">
+                <p>
+                    <label for="name">Customer name</label><br>
+                    <!-- Added name="name" -->
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required><br><br>
+                </p>
+                <p>
+                    <label for="phone">Mobile number</label><br>
+                    <!-- Added name="phone" -->
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your Mobile no." required><br><br>
+                </p>
+                <p>
+                    <label for="email">Email</label><br>
+                    <!-- Added name="email" -->
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+                </p>
+                <p>
+                    <label>Gender</label><br>
+                    <!-- Added value attributes -->
+                    <input type="radio" name="Gender" value="Male" checked> Male
+                    <input type="radio" name="Gender" value="Female"> Female
+                </p>
+                <p>
+                    <label for="password">Password</label><br>
+                    <!-- Added name="password" -->
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required><br><br>
+                </p>
+                <p>
+                    <label for="confirm_password">Confirm password</label><br>
+                    <!-- Added name="confirm_password" -->
+                    <input type="password" id="confirm_password" name="confirm_password" placeholder="Confirm your password" required><br><br>
+                </p>
+                <p>
+                    <button type="submit">Sign up</button>
+                    <!-- Back button to return to login -->
+                    <a href="/"><button type="button">Back to Login</button></a>
+                </p>
+            </form>
+        </fieldset>
+    </center>
+</body>
+</html>

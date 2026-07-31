@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FOOD ORDERING SYSTEM</title>
+    </head>
+    <body>
+        <center>
+            <b>FOOD ORDERING SYSTEM</b>
+            <h1>ONLINE FOOD MENU</h1>
+            <hr width="70%">
+        </center>
+
+        <h2>Available Menu</h2>
+        <table border="1" cellpadding="8">
+            <tr>
+                <th>Item ID</th>
+                <th>Food Item</th>
+                <th>Category</th>
+                <th>Price (₹)</th>
+            </tr>
+            <tr>
+                <td>201</td>
+                <td>Chicken Biryani</td>
+                <td>Main Course</td>
+                <td>180</td>
+            </tr>
+            <tr>
+                <td>202</td>
+                <td>Veg Fried Rice</td>
+                <td>Main Course</td>
+                <td>120</td>
+            </tr>
+            <tr>
+                <td>203</td>
+                <td>Paneer Butter Masala</td>
+                <td>Side Dish</td>
+                <td>150</td>
+            </tr>
+            <tr>
+                <td>204</td>
+                <td>Cold Coffee</td>
+                <td>Beverage</td>
+                <td>80</td>
+            </tr>
+        </table><br>
+
+        <hr>
+
+        <h2>Place Your Order</h2>
+        <form action="/payment" method="POST">
+            <label for="name">Your Name</label><br>
+            <input type="text" id="name" name="Name" placeholder="Enter your name" required><br><br>
+
+            <label for="item">Select Food Item</label><br>
+            <select id="item" name="FoodItem" required>
+                <option value="">Select Item</option>
+                <option value="Chicken Biryani">Chicken Biryani - ₹180</option>
+                <option value="Veg Fried Rice">Veg Fried Rice - ₹120</option>
+                <option value="Paneer Butter Masala">Paneer Butter Masala - ₹150</option>
+                <option value="Cold Coffee">Cold Coffee - ₹80</option>
+            </select><br><br>
+
+            <label for="quantity">Quantity</label><br>
+            <input type="number" id="quantity" name="Quantity" min="1" value="1" required><br><br>
+
+            <label for="date">Order Date</label><br>
+            <input type="date" id="date" name="Date" required><br><br>        
+
+            <button type="submit">Complete Payment</button>
+            <input type="reset">
+        </form>
+
+        <hr>
+
+        <h2>Recent Orders</h2>
+        <table border="1" cellpadding="8">
+            <tr>
+                <th>Order ID</th>
+                <th>Name</th>
+                <th>Food Item</th>
+                <th>Quantity</th>
+            </tr>
+            <tr>
+                <td>3001</td>
+                <td>JEEVA</td>
+                <td>Chicken Biryani</td>
+                <td>2</td>
+            </tr>
+            <tr>
+                <td>3002</td>
+                <td>GURU</td>
+                <td>Veg Fried Rice</td>
+                <td>1</td>
+            </tr>
+        </table><br>
+
+        <center>
+            <footer>
+                <hr>
+                <p>&copy; 2026 NGP Food Ordering System. All Rights Reserved.</p>
+            </footer>
+        </center>
+    </body>
+</html>
